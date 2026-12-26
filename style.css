@@ -47,3 +47,7 @@ a:hover{color:#304fff}
 @media(max-width:730px){.persona{grid-template-columns:1fr;gap:26px;margin-top:28px;padding-top:22px}}
 .persona{grid-template-columns:96px 1fr 1fr;gap:28px}.persona .avatar{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover}
 @media(max-width:730px){.persona{grid-template-columns:1fr;gap:22px}}
+
+.hero.me{display:flex;justify-content:space-between;align-items:flex-start;gap:48px}
+.me .portrait{flex:none;margin-right:9vw;width:clamp(220px,21vw,320px);aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+@media(max-width:730px){.hero.me{flex-direction:column;gap:28px}.me .portrait{width:56vw;margin-right:0}}
